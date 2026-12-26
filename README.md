@@ -77,3 +77,13 @@ verified by real path inside its own folder.
 
 Free and **noncommercial**: see `LICENSE` (CC BY-NC 4.0 for documentation and
 the same noncommercial condition for the code).
+
+## Credits and prior art
+
+The edge format used by the node index — explicit bridges with confidence
+labels (EXTRACTED / INFERRED / AMBIGUOUS), exact source citation, hash-based
+caching, weakest-link path reporting, and `also_seen` ambiguity handling — was
+inspired by [Graphify](https://github.com/Graphify-Labs/graphify) by
+Graphify Labs (Apache-2.0, with earlier MIT-licensed portions). No Graphify
+code is included in this repository; only the format idea was adapted, under
+an ego-first gate that Graphify does not have. Credit where it is due.
