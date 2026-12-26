@@ -1,0 +1,25 @@
+Soulgate Criteria Node System — license
+
+Documentation (docs/ and README.md):
+  Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0).
+  Full text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+Code (code/):
+  Offered under the same NONCOMMERCIAL condition: you may use it, copy it,
+  modify it, and share it with attribution, provided it is not for commercial
+  purposes and not as part of a paid product or service.
+
+Noncommercial use, clarified:
+  - Allowed: personal use, study, research, community or nonprofit projects,
+    and sharing derivatives with attribution under this same condition.
+  - Not allowed without prior written permission from the author: selling it,
+    charging for it, including it in a commercial product or service, or using
+    it to obtain a direct commercial advantage.
+
+No warranty: this material is experimental and is provided "as is", without
+warranty of any kind. The author is not liable for damages arising from its
+use.
+
+Note: CC BY-NC is not a conventional code license; if a software license with
+a noncommercial clause is preferred (e.g. PolyForm Noncommercial 1.0.0), this
+file can be replaced before publication.
