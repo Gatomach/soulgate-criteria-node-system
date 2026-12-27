@@ -34,3 +34,11 @@ long-running work across sessions and contexts.
   measuring.
 - **2026-12-26** — Public release as Soulgate Criteria Node System,
   noncommercial, with credit to Graphify for the edge-format inspiration.
+
+- **2026-12-27** — Cellular-motor note reviewed and trimmed: one pull
+  mechanism specialized by load class, directed rails in the generated
+  logbook view, custody hash chain over the existing WAL, GPU-ms budget
+  gate that blocks writes/sends/spending but never answers, anti-rigor
+  reserve with written release rule; golden-angle/fractal rules kept as
+  future hypotheses, reaction-diffusion only as a falsifiable
+  load-sharing simulation.
