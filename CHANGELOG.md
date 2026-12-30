@@ -42,3 +42,6 @@ long-running work across sessions and contexts.
   reserve with written release rule; golden-angle/fractal rules kept as
   future hypotheses, reaction-diffusion only as a falsifiable
   load-sharing simulation.
+
+## 2026-12-30
+- Functional organ updates: live gate, bridge nodes, Librarian Agent, initiative trigger, inheritance manifesto, universal globe instruction, cellular motors, introspection. Light technical list, no private data.
