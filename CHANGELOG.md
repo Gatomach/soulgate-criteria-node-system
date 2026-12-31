@@ -45,3 +45,6 @@ long-running work across sessions and contexts.
 
 ## 2026-12-30
 - Functional organ updates: live gate, bridge nodes, Librarian Agent, initiative trigger, inheritance manifesto, universal globe instruction, cellular motors, introspection. Light technical list, no private data.
+
+## 2026-12-31
+- Stage 24 anchor/scene gate history: with-scene/without-scene nodes, warm self-recognition per globe, live bridges, universal own-globes instruction. History only, no installable package, no private data.
